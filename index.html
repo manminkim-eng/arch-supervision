@@ -606,6 +606,9 @@ footer.mm-foot{position:relative;z-index:1;border-top:1px solid #e4e9f0;backgrou
 #a4Page :is(.a4-top-bar,.a4-bot-bar){border-radius:0!important}
 @page{@bottom-left{border-top:0!important}@bottom-center{border-top:0!important}@bottom-right{border-top:0!important}}   
 </style>
+<style id="mm-signset">
+@media print{#a4Page .a4-sign,#a4-page .a4-sign,.a4-sign{break-inside:avoid!important;page-break-inside:avoid!important}}
+</style>
 </head>
 <body>
 
