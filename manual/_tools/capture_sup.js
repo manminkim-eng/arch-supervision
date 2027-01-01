@@ -3,9 +3,9 @@
 const {chromium}=require(process.env.MM_PW||'playwright');const fs=require('fs');const path=require('path');const {setup,server}=require('./serve');
 const repo=path.resolve(process.argv[2]),out=path.resolve(process.argv[3]);fs.mkdirSync(out,{recursive:true});
 const VW=1440,VH=900,DSF=1.25,PORT=8893;
-/* 예제 A = 앱 초기값: 건축·기계·토목 고급 6개월 + 비상주 특급 2개월 · 제경비 110% · 기술료 20% → 공급가액 351,634,741원 · 합계 386,798,000원
+/* 예제 A = 앱 초기값: 건축·기계·토목 고급 6개월 + 비상주 특급 2개월 · 제경비 110% · 기술료 20% → 공급가액 370,112,560원 · 합계 407,123,000원
    예제 B = 변형: 건축 특급 12개월 · 기계 고급 6개월 · 토목 중급 4.5개월 · 비상주 기술사/건축사 3개월 · 115% · 30% · 직접경비 5,000,000 · 보험료 1,200,000 · NEGO 3,000,000 */
-const FREEZE=`(()=>{const T=new Date(2026,9,11,10,0,0).getTime();const D=Date;class F extends D{constructor(...a){if(a.length)super(...a);else super(T);}static now(){return T;}}window.Date=F;window.alert=()=>{};window.confirm=()=>true;try{localStorage.clear()}catch(e){}})()`;
+const FREEZE=`(()=>{const T=new Date(2027,0,1,10,0,0).getTime();const D=Date;class F extends D{constructor(...a){if(a.length)super(...a);else super(T);}static now(){return T;}}window.Date=F;window.alert=()=>{};window.confirm=()=>true;try{localStorage.clear()}catch(e){}})()`;
 const HELP=`window.__vis=e=>e&&e.getClientRects().length>0;
 window.__set=(id,v)=>{const e=document.getElementById(id);e.value=String(v);e.dispatchEvent(new Event(e.tagName==='SELECT'?'change':'input',{bubbles:true}));};
 window.__chk=(id,v)=>{const e=document.getElementById(id);if(e.checked!==v)e.click();};
